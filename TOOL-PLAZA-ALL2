@@ -188,7 +188,6 @@ getgenv().Settings = {
         {Name = "Mini Pinata", Data = {Price = "50k"}},
 
         --{Name = "Crystal Key", Data = {Price = "9k"}},
-        --{Name = "Tech Key", Data = {Price = "40k"}},
         --{Name = "Secret Key", Data = {Price = "28k"}},
         {Name = "Void Key", Data = {Price = "35k"}},
         {Name = "Fantasy Key", Data = {Price = "35k"}},
@@ -200,6 +199,7 @@ getgenv().Settings = {
         {Name = "Shiny Rainbow All Huges", Data = {Price = "+3%", Min_sell = "+5%", Max_sell = "5b", sold_by_convention = true}},
         {Name = "Shiny All Huges", Data = {Price = "+1%", Min_sell = "+5%", Max_sell = "900m", sold_by_convention = true}},
 		{Name = "Shiny Golden All Huges", Data = {Price = "+1%", Min_sell = "+5%", Max_sell = "5b", sold_by_convention = true}},
+        {Name = "Tech Key", Data = {Price = "+5%"}},
     },
 ["xoa_Map"] = true,
 
